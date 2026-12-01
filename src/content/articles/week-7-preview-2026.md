@@ -37,7 +37,7 @@ Fireballs nasbírali 8&nbsp;561 FP, což představuje průměr 1&nbsp;426,8 bodu
 
 Šesté kolo rozdíl mezi jejich výkony ještě zvýraznilo.
 
-Fireballs porazili Tachovského Gadža 1&nbsp;486 : 1&nbsp;286. Mustachios naopak vybojovali proti MC Rising Stars těsné vítězství 1&nbsp;190 : 1&nbsp;185. Rozhodlo pouhých pět fantasy bodů.
+Fireballs porazili Tachovského Gadža 1&nbsp;486 : 1&nbsp;285. Mustachios naopak vybojovali proti MC Rising Stars těsné vítězství 1&nbsp;190 : 1&nbsp;185. Rozhodlo pouhých pět fantasy bodů.
 
 V tabulce mají obě výhry stejnou hodnotu. Z analytického pohledu však ukazují odlišnou úroveň dosavadní bodové produkce.
 
@@ -79,7 +79,7 @@ Pro fantasy organizaci představují i tyto tři absence citelné omezení. Zdra
 
 Na druhé straně stojí Kutlak’s Amateurs.
 
-Po porážce s Pilsen Beers 1&nbsp;203 : 1&nbsp;297 mají bilanci 1–5. Přestože v šestém kole překonali hranici 1&nbsp;200 FP, na druhé vítězství v sezoně stále čekají.
+Po porážce s Pilsen Beers 1&nbsp;203 : 1&nbsp;298 mají bilanci 1–5. Přestože v šestém kole překonali hranici 1&nbsp;200 FP, na druhé vítězství v sezoně stále čekají.
 
 Soupisku navíc v závěru listopadu doplnil P. J. Washington.
 
@@ -97,7 +97,7 @@ Jedna výhra sezonu nezachrání. Může ale alespoň zlepšit pondělní nálad
 
 ### Tři výhry v řadě proti nováčkovi hledajícímu odpověď
 
-Po katastrofálním startu 0–3 dokázala Plzeň třemi vítězstvími v řadě vyrovnat sezonní bilanci na 3–3. Poslední úspěch proti Kutlak’s Amateurs (1&nbsp;297 : 1&nbsp;203) tak potvrdil výrazné výsledkové zlepšení.
+Po katastrofálním startu 0–3 dokázala Plzeň třemi vítězstvími v řadě vyrovnat sezonní bilanci na 3–3. Poslední úspěch proti Kutlak’s Amateurs (1&nbsp;298 : 1&nbsp;203) tak potvrdil výrazné výsledkové zlepšení.
 
 Pilsen Beers se nyní mohou poprvé v sezoně dostat do kladné bilance. Po úvodních třech kolech by taková vyhlídka nejspíš zněla poněkud optimisticky.
 
@@ -133,7 +133,7 @@ Chlumčany navíc zůstávají aktivní na hráčském trhu. V průběhu listopa
 
 Samotná jména vítězství nezaručují, ale ukazují, že vicemistři průběžně pracují na podobě svého týmu.
 
-Tachovský Gadžo vstupuje do zápasu s bilancí 2–4. V šestém kole podlehl Fireballs 1&nbsp;286 : 1&nbsp;486.
+Tachovský Gadžo vstupuje do zápasu s bilancí 2–4. V šestém kole podlehl Fireballs 1&nbsp;285 : 1&nbsp;486.
 
 Není však důvod Tachov podceňovat. Už ve [třetím kole](../weekly-recap-3-2026/) dokázal porazit Litice Hoopers 1&nbsp;413 : 1&nbsp;339 a předvedl tak výkon, který potvrzuje jeho schopnost držet krok s kvalitní konkurencí.
 
@@ -181,7 +181,7 @@ Zápas nabídne srovnání mezi týmem, který se snaží proměňovat individu�
 
 **✅ SPRÁVNÁ PŘEDPOVĚĎ**
 
-Pilsen Beers zvítězili 1&nbsp;297 : 1&nbsp;203.
+Pilsen Beers zvítězili 1&nbsp;298 : 1&nbsp;203.
 
 <strong class="review-label">Celková bilance</strong> 5 správných tipů ze 6 — úspěšnost 83,3 %
 
