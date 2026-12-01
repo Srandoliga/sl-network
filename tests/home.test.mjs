@@ -204,6 +204,26 @@ test('živá data po 5. kole: skóre, hosté/domácí podle ESPN rozpisu a bilan
   assert.equal(w.gameOfWeek.margin, 180);
 });
 
+test('živá data po 6. kole: konečné skóre ESPN, hosté/domácí podle ESPN rozpisu a bilance podle Recapu #6', () => {
+  const r6 = liveAll.filter((g) => g.season === '2026/27' && g.matchup === 6);
+  assert.deepEqual(Object.fromEntries(r6.map((g) => [g.teams.join(' @ '), g.scores.join(':')])), {
+    'little-barns-fireballs @ tachovsky-gadzo': '1486:1285', 'acl-rokycany @ abukuafi-vzdejto': '963:1197',
+    'pilsen-beers @ kutlaks-amateurs': '1298:1203', 'litice-hoopers @ chlumcany-jzd': '907:1343', 'mc-rising-stars @ los-mustachios': '1185:1190',
+  });
+  const rec = (t) => { const r = seasonRecord(liveUpTo(6), '2026/27', t); return `${r.w}-${r.l}`; };
+  assert.deepEqual(Object.fromEntries(playing.map((t) => [t, rec(t)])), {
+    'acl-rokycany': '2-4', 'little-barns-fireballs': '5-1', 'pilsen-beers': '3-3', 'chlumcany-jzd': '4-2', 'los-mustachios': '5-1',
+    'kutlaks-amateurs': '1-5', 'abukuafi-vzdejto': '3-3', 'tachovsky-gadzo': '2-4', 'litice-hoopers': '3-3', 'mc-rising-stars': '2-4',
+  });
+  // Součty, které uvádí Week 7 Preview (Fireballs 8 561, Mustachios 8 060).
+  assert.equal(seasonRecord(liveUpTo(6), '2026/27', 'little-barns-fireballs').pf, 8561);
+  assert.equal(seasonRecord(liveUpTo(6), '2026/27', 'los-mustachios').pf, 8060);
+  const w = weekSummary(liveUpTo(6), '2026/27', [recap(6, '2026-11-30T12:00:00+01:00', { gameOfWeek: { teams: ['los-mustachios', 'mc-rising-stars'] } })]);
+  assert.equal(w.matchup, 6);
+  assert.equal(w.span, '23.–29. listopadu 2026');
+  assert.equal(w.gameOfWeek.margin, 5);
+});
+
 import { releasedRounds, publicGames } from '../src/lib/home.js';
 
 test('výsledky kola se zobrazí až s vydaným Weekly Recapem (jediný zdroj dat, jen filtr zobrazení)', () => {
