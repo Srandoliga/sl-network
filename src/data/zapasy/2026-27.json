@@ -4,7 +4,7 @@
   "inProgress": true,
   "source": "Redakční databáze Srandoliga_2026-27_databaze.json (ESPN League Schedule, Scoreboard a FantasyCast; originály v podklady/originaly/) a ESPN FantasyCast 9. 11. 2026 pro 3. kolo.",
   "verification": "partial",
-  "verificationNote": "Rozehraná sezona: jen dokončená a redakčně potvrzená kola (stav u každého kola). Pořadí v `teams` a `scores` = hosté, domácí (jako v historických sezonách). Kolo 1 trvalo 6 dní. Kolo 1 = opravená skóre ESPN z 30. 10. 2026, potvrzená redakcí 12. 11. 2026 (včetně MC Rising Stars × Chlumčany JZD 1 027 : 1 116). Weekly Recap #1 (26. 10.) uvádí původní hodnoty (Fireballs × Litice 1 320 : 1 084, MC Rising Stars × Chlumčany 1 032 : 1 118, Gadžo × Kutlak’s 1 263 : 1 067, ACL × Pilsen 1 138 : 1 078, Los Mustachios × AbuKaufí 1 161 : 1 046) a vědomě se nemění. Kolo 3 = skóre z ESPN FantasyCast 9. 11. 2026 (podklad Weekly Recapu #3), ponechané redakcí 12. 11. 2026; případné pozdější korekce ESPN se ověří při přípravě Weekly Recapu #4. Kolo 4 = konečné skóre podle ESPN screenshotu z 18. 11. 2026 (shodné s Weekly Recapem #4). Kolo 5 = konečné skóre z redakčního zadání Weekly Recapu #5 (23. 11. 2026). Kolo 6 = konečné skóre podle ESPN Scoreboard screenshotu z 1. 12. 2026; Week 7 Preview opraveno na stejné hodnoty (Pilsen × Kutlak’s 1 298 : 1 203, Fireballs × Gadžo 1 486 : 1 285).",
+  "verificationNote": "Rozehraná sezona: jen dokončená a redakčně potvrzená kola (stav u každého kola). Pořadí v `teams` a `scores` = hosté, domácí (jako v historických sezonách). Kolo 1 trvalo 6 dní. Kolo 1 = opravená skóre ESPN z 30. 10. 2026, potvrzená redakcí 12. 11. 2026 (včetně MC Rising Stars × Chlumčany JZD 1 027 : 1 116). Weekly Recap #1 (26. 10.) uvádí původní hodnoty (Fireballs × Litice 1 320 : 1 084, MC Rising Stars × Chlumčany 1 032 : 1 118, Gadžo × Kutlak’s 1 263 : 1 067, ACL × Pilsen 1 138 : 1 078, Los Mustachios × AbuKaufí 1 161 : 1 046) a vědomě se nemění. Kolo 3 = skóre z ESPN FantasyCast 9. 11. 2026 (podklad Weekly Recapu #3), ponechané redakcí 12. 11. 2026; případné pozdější korekce ESPN se ověří při přípravě Weekly Recapu #4. Kolo 4 = konečné skóre podle ESPN screenshotu z 18. 11. 2026 (shodné s Weekly Recapem #4). Kolo 5 = konečné skóre z redakčního zadání Weekly Recapu #5 (23. 11. 2026). Kolo 6 = konečné skóre podle ESPN Scoreboard screenshotu z 1. 12. 2026; Week 7 Preview opraveno na stejné hodnoty (Pilsen × Kutlak’s 1 298 : 1 203, Fireballs × Gadžo 1 486 : 1 285). Kolo 7 = konečné skóre z redakčního zadání Weekly Recapu #7 (7. 12. 2026).",
   "matchups": [
     {
       "matchup": 1,
@@ -65,6 +65,16 @@
       "days": 7,
       "status": "final",
       "source": "Konečné skóre 6. kola podle ESPN Scoreboard screenshotu z 1. 12. 2026 (shodné s Weekly Recapem #6). Hosté/domácí podle ESPN League Schedule (redakční databáze 2026/27)."
+    },
+    {
+      "matchup": 7,
+      "kind": "regular",
+      "espnLabel": "Matchup 7",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "days": 7,
+      "status": "final",
+      "source": "Konečné skóre 7. kola podle redakčního zadání Weekly Recapu #7 (ESPN FantasyCast 30. 11.–6. 12. 2026). Hosté/domácí podle ESPN League Schedule (redakční databáze 2026/27)."
     }
   ],
   "games": [
@@ -396,6 +406,61 @@
       "scores": [
         1185,
         1190
+      ]
+    },
+    {
+      "matchup": 7,
+      "teams": [
+        "los-mustachios",
+        "little-barns-fireballs"
+      ],
+      "scores": [
+        1139,
+        1144
+      ]
+    },
+    {
+      "matchup": 7,
+      "teams": [
+        "litice-hoopers",
+        "pilsen-beers"
+      ],
+      "scores": [
+        881,
+        1203
+      ]
+    },
+    {
+      "matchup": 7,
+      "teams": [
+        "kutlaks-amateurs",
+        "acl-rokycany"
+      ],
+      "scores": [
+        1204,
+        1093
+      ]
+    },
+    {
+      "matchup": 7,
+      "teams": [
+        "abukuafi-vzdejto",
+        "mc-rising-stars"
+      ],
+      "scores": [
+        931,
+        1055
+      ]
+    },
+    {
+      "matchup": 7,
+      "teams": [
+        "tachovsky-gadzo",
+        "chlumcany-jzd"
+      ],
+      "scores": [
+        1031,
+        1159
       ]
     }
   ]

@@ -23,7 +23,7 @@ Pilsen Beers zahájili sezonu třemi porážkami.
 
 Dnes mají bilanci 4–3 a nejdelší aktuální vítěznou sérii v lize.
 
-Little Barns Fireballs mezitím porazili Los Mustachios o pouhých pět fantasy bodů a osamostatnili se na čele soutěže.
+Little Barns Fireballs mezitím [porazili Los Mustachios o pouhých pět fantasy bodů](../weekly-recap-7-2026/) a osamostatnili se na čele soutěže.
 
 Na opačné straně výsledkové tabulky stojí úřadující šampioni ACL Rokycany.
 
