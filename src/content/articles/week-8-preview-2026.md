@@ -307,7 +307,7 @@ Chlumčany potvrzují, že loňská finálová účast nebyla náhodná.
 
 Litice a Rokycany vstupovaly do sezony s odlišnými očekáváními. Nyní však obě organizace hledají totéž: cestu zpět k vítězstvím.
 
-Ve středu 9. prosince se navíc vrátí Beyond the Score.
+Ve středu 9. prosince se navíc vrátí [Beyond the Score](../beyond-the-score-smula-na-los-2026/).
 
 Vincent „Two Sources“ Vrána připravuje historicko-investigativní speciál věnovaný samotnému rozpisu Srandoligy.
 
