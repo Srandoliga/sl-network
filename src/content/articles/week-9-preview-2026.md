@@ -75,7 +75,7 @@ A dnes?
 
 **Pět výher v řadě. Bilance 5–3.**
 
-V osmém kole Plzeň porazila Tachovského Gadža těsně **805 : 764**.
+V osmém kole Plzeň porazila Tachovského Gadža těsně **805 : 763**.
 
 Tentokrát nešlo o bodovou exhibici. Pilsen Beers však dokázali získat vítězství i s podstatně nižší produkcí než v předchozích týdnech.
 
@@ -134,7 +134,7 @@ Tento případ jsme podrobně analyzovali ve speciálu [Beyond the Score: Smůla
   <tbody>
     <tr><td>Bilance</td><td class="ledger__num">6–2</td><td class="ledger__num">5–3</td></tr>
     <tr><td>Aktuální vítězná série</td><td class="ledger__num">3</td><td class="ledger__num">5</td></tr>
-    <tr><td>Poslední zápas</td><td class="ledger__num">Výhra<br>o&nbsp;186&nbsp;FP</td><td class="ledger__num">Výhra<br>o&nbsp;41&nbsp;FP</td></tr>
+    <tr><td>Poslední zápas</td><td class="ledger__num">Výhra<br>o&nbsp;186&nbsp;FP</td><td class="ledger__num">Výhra<br>o&nbsp;42&nbsp;FP</td></tr>
     <tr><td>Mistrovská finále</td><td class="ledger__num">1</td><td class="ledger__num">2</td></tr>
   </tbody>
 </table>
@@ -419,9 +419,9 @@ Jenže realita je neúprosná.
 
 **Dvě vítězství z osmi zápasů.**
 
-Tachov naposledy podlehl Plzni těsně **764 : 805**.
+Tachov naposledy podlehl Plzni těsně **763 : 805**.
 
-Přestože šlo o porážku, rozdíl pouhých 41&nbsp;FP ukazuje, že soupeř nebyl nedostižný.
+Přestože šlo o porážku, rozdíl pouhých 42&nbsp;FP ukazuje, že soupeř nebyl nedostižný.
 
 Aktuální soupiska ovšem obsahuje i zdravotní komplikace.
 
@@ -469,7 +469,7 @@ V osmém kole správně [předpověděl vítězství Pilsen Beers nad Tachovský
 
 **Oficiální tip Week 8: Pilsen Beers ✅**
 
-Skutečný výsledek: 805 : 764.
+Skutečný výsledek: 805 : 763.
 
 <section class="tracker" aria-label="Bilance Bensonových oficiálních vítězných tipů">
   <p class="tracker__label">Celková bilance</p>
